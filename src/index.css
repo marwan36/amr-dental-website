@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{@apply bg-sand text-ink font-sans antialiased}
+.reveal{animation:up .8s ease both}@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reveal{animation:none}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid #B8976A;outline-offset:3px}
+
+.r{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.r.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}}
+[dir=rtl] [class*="tracking-"]{letter-spacing:0!important}
+[dir=rtl] body,[dir=rtl] .font-serif{font-family:Cairo,sans-serif}[dir=rtl] .font-serif{line-height:1.35}
+section[id]{scroll-margin-top:64px}
